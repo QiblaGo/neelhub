@@ -1,0 +1,8 @@
+node_modules/
+frontend/dist/
+backend/.env
+backend/data/*.json
+backend/uploads/quotes/*
+!backend/uploads/quotes/.gitkeep
+*.log
+.DS_Store
