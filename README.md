@@ -106,6 +106,15 @@ Email set na ho to bhi quotations save hoti hain aur admin panel mein nazar aati
 
 Is website mein Node.js backend hai, is liye ise aisi jagah chahiye jahan Node chal sake aur data (quotations, files) mehfooz rahe. Do raaste:
 
+### Aasaan tareeqa: deploy.sh (Ubuntu server, nginx + pm2 pehle se ho)
+
+```bash
+cd /var/www/neelhub
+sudo bash deploy.sh          # pehli dafa, aur har update (git pull) ke baad
+sudo bash deploy.sh --ssl    # Cloudflare DNS lagne ke baad, aik dafa
+```
+Script sirf NeelHub ki cheezein banati hai (pm2 "neelhub", nginx file "neelhub"); doosri sites ko nahi chheedti.
+
 ### Raasta A — VPS (mashwara: sasta aur poora control)
 Koi bhi Ubuntu VPS (Hostinger, DigitalOcean, Contabo; taqreeban $4–6 mahana).
 
