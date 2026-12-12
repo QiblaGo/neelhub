@@ -102,7 +102,7 @@ step "5/6  pm2 process \"$APP_NAME\""
 if pm2_running; then
   pm2 restart "$APP_NAME" --update-env
 else
-  pm2 start backend/src/server.js --name "$APP_NAME" --cwd "$APP_DIR/backend"
+  pm2 start "$APP_DIR/backend/src/server.js" --name "$APP_NAME" --cwd "$APP_DIR/backend"
 fi
 pm2 save >/dev/null
 
